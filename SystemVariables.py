@@ -2,7 +2,7 @@ from pathlib import Path
 
 class SystemVariables:
     mayorversion = "1"
-    minorversion = "1"
+    minorversion = "2"
     paths = []
     path = Path("./")
     @classmethod
